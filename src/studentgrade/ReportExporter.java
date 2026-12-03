@@ -15,7 +15,7 @@ public class ReportExporter {
 
     public boolean isSameStudent(String idA, String idB) {
         // Flaw 3: strings compared with == instead of equals() (bug)
-        return idA == idB;
+        return idA != null && idA.equals(idB);
     }
 
     public String export(Student student) {
